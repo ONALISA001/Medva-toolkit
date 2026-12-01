@@ -10,7 +10,7 @@ By James Mbari, HIPAA-certified medical virtual assistant.
 | 1 | [VA Daily Dashboard and EOD Report](01-va-daily-dashboard/) | Tested in Google Sheets (Nov 24, 2026) |
 | 2 | [Insurance Verification Toolkit](02-insurance-verification/) | Tested in Google Sheets (Nov 25, 2026) |
 | 3 | [Prior Authorization Tracker](03-prior-auth-tracker/) | Tested in Google Sheets (Dec 1, 2026) |
-| 4 | [Referral Tracker](04-referral-tracker/) | Built, needs testing in Google Sheets |
+| 4 | [Referral Tracker](04-referral-tracker/) | Tested in Google Sheets (Dec 1, 2026) |
 | 5 | [Patient Intake Pipeline](05-patient-intake/) | Built, needs testing in Google Sheets |
 | 6 | [Appointment Reminder and No-Show Reducer](06-appointment-reminders/) | Built, needs testing in Google Sheets |
 | 7 | [Clinic HIPAA Security Checklist](07-hipaa-security-checklist/) | Built and checked in a browser |
